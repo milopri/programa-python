@@ -1,7 +1,7 @@
 # ----------------------------------------------------------------------
 # Nombre del estudiante: Gabriel Camilo Prieto Orozco
 # Grupo: 213022_534
-# Programa: Ingeniería de Sistemas
+# Programa: Ingeniería Multimedia
 # Fase 5 - Evaluación Final POA - Problema 5
 # Cálculo de horas semanales y clasificación de la jornada laboral
 # ----------------------------------------------------------------------
